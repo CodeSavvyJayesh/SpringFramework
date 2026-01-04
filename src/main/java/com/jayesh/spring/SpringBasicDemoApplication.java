@@ -7,7 +7,7 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class SpringBasicDemoApplication implements CommandLineRunner {
+public class SpringBasicDemoApplication  {
 
     @Autowired
     private DBConnection dbConnection;
@@ -16,8 +16,5 @@ public class SpringBasicDemoApplication implements CommandLineRunner {
         SpringApplication.run(SpringBasicDemoApplication.class, args);
     }
 
-    @Override
-    public void run(String... args) {
-         dbConnection.connection();
-    }
+
 }
